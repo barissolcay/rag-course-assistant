@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+openai
+pymupdf
+python-docx
+python-pptx
+sentence-transformers
+chromadb
+pytesseract
+pillow
+pandas
+numpy
+tqdm
+langdetect
+pytest
