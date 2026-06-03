@@ -25,6 +25,8 @@ Copy-Item .env.example .env
 
 Edit `.env` and set `MINIMAX_API_KEY`.
 
+The default LLM is `MiniMax-M3`; override `MINIMAX_MODEL` in `.env` if you want to pin a different MiniMax release.
+
 For OCR fallback on Windows, install Tesseract OCR separately and make sure `tesseract` is available on PATH. The app can still run without OCR, but image-based PDFs will have weaker coverage.
 
 ## Build The Index
